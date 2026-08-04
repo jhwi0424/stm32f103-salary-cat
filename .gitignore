@@ -1,0 +1,39 @@
+# Keil MDK build products
+Output/
+Listings/
+Objects/
+*.axf
+*.bin
+*.d
+*.dep
+*.elf
+*.hex
+*.htm
+*.lnp
+*.lst
+*.map
+*.o
+*.sct
+
+# Keil per-user and temporary files
+*.bak
+*.crf
+*.iex
+*.tra
+*.uvguix.*
+*.uvoptx
+*.uvprojx.bak
+JLinkLog.txt
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*~
